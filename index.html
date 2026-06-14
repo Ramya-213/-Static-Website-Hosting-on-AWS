@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    ============================================================
+    PROJECT 1: Awesome Static Website Hosting on AWS S3 + CloudFront
+    CodTech Cloud Computing Internship
+    ============================================================
+    This static website is deployed on:
+    - AWS S3 (Simple Storage Service) for file hosting
+    - AWS CloudFront CDN for global content delivery
+    - Route 53 (optional) for custom domain
+    ============================================================
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CloudTech Portfolio | Static Hosting on AWS S3</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar">
+    <div class="nav-logo">☁️ CloudPortfolio</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="badge">Hosted on AWS S3 + CloudFront</span>
+      <h1>Cloud Computing<br/><em>Portfolio</em></h1>
+      <p>A blazing-fast static website served globally via Amazon CloudFront CDN, stored on AWS S3. Zero servers. 100% scalable.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="cloud-diagram">
+        <div class="node user">👤 User</div>
+        <div class="arrow">→</div>
+        <div class="node cdn">🌐 CloudFront</div>
+        <div class="arrow">→</div>
+        <div class="node s3">🪣 S3 Bucket</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / HOW IT WORKS ===== -->
+  <section class="about" id="about">
+    <h2>How Static Hosting Works</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🪣</div>
+        <h3>AWS S3 Bucket</h3>
+        <p>All HTML, CSS, JS and assets are uploaded to an S3 bucket with static website hosting enabled. Acts as the origin server.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>CloudFront CDN</h3>
+        <p>CloudFront distribution caches your site at 400+ edge locations worldwide for ultra-low latency access globally.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔒</div>
+        <h3>HTTPS & Security</h3>
+        <p>Free SSL/TLS certificate via AWS Certificate Manager. HTTPS enforced. Bucket policy restricts direct S3 access.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💰</div>
+        <h3>Cost Effective</h3>
+        <p>Pay only for storage (~$0.023/GB) and data transfer. A typical portfolio site costs less than $1/month.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects" id="projects">
+    <h2>Deployment Steps</h2>
+    <div class="steps">
+      <div class="step"><span class="step-num">01</span><div><h4>Create S3 Bucket</h4><p>Enable static website hosting. Set index.html as root document.</p></div></div>
+      <div class="step"><span class="step-num">02</span><div><h4>Upload Files</h4><p>Upload all HTML, CSS, JS files to the bucket via AWS Console or CLI.</p></div></div>
+      <div class="step"><span class="step-num">03</span><div><h4>Set Bucket Policy</h4><p>Apply a bucket policy to allow public read access to objects.</p></div></div>
+      <div class="step"><span class="step-num">04</span><div><h4>Create CloudFront Distribution</h4><p>Point CloudFront origin to the S3 bucket endpoint. Enable HTTPS.</p></div></div>
+      <div class="step"><span class="step-num">05</span><div><h4>Go Live!</h4><p>Your site is now globally distributed. Share the CloudFront URL.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <h2>Hosted With AWS</h2>
+    <p>This website is a live demonstration of static website hosting on Amazon Web Services.</p>
+    <div class="tech-stack">
+      <span>AWS S3</span><span>CloudFront</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>CodTech Cloud Computing Internship | Project 1: Static Website Hosting</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
